@@ -17,6 +17,8 @@ PYQ-Papers/
     Language Papers/     Marathi, Hindi, English, Sanskrit, Urdu, Arabic, German
     Supplementary Exam - June 2026/
   2025/  2024/  2023/  2022/  2020/  2019/   (same layout)
+  2021/
+    Supplementary Exam - September 2021/   Maths 1, Maths 2, Science 1, Science 2 (the only 2021 exam)
 Model-Question-Papers/
   Prelim and Practice Papers/   full prelim exams from schools (2025-26, 2024-25, 2018-19)
   Question Banks (SCERT Maharashtra)/   2022 and 2023, English and Marathi medium
@@ -28,7 +30,8 @@ File names look like `SSC March 2026 - Maths 1 Algebra - Marathi Medium.pdf`.
 ## Notes
 
 - Every board paper was checked against the paper code (for example N 919) and the exam date printed on it.
-- There are no 2021 papers, because the 2021 SSC exam was cancelled due to COVID. The March 2020 Geography paper was cancelled too.
+- The March 2021 SSC exam was cancelled due to COVID. The board held only a September 2021 exam, for Algebra, Geometry, Science 1 and Science 2, and those four papers are here. The March 2020 Geography paper was cancelled too.
+- German (composite) papers for March 2022 and March 2024 could not be found online. The August 2022 supplementary German paper is included.
 - Language papers are the same for every medium.
 
 ## Sources and credit
