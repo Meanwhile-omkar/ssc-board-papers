@@ -1,0 +1,6 @@
+// Cloudflare Workers static assets: serves the PDFs in this repo as they are (no build, no code).
+{
+  "name": "ssc-board-papers",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}

@@ -1,0 +1,4 @@
+# Lets the SSC papers page (omkarharyan.paperkitelabs.com) fetch PDFs for the "Download everything" ZIP.
+/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400
