@@ -1,6 +1,6 @@
 # Maharashtra SSC (Class 10) Board Papers – 2019 to 2026
 
-Free past board question papers (PYQs), prelim papers and SCERT question banks for the Maharashtra State Board SSC exam, in English and Marathi medium.
+Free past board question papers (PYQs), prelim papers and SCERT question banks for the Maharashtra State Board SSC exam, in English, Marathi, Hindi and Urdu medium.
 
 **Easiest way to use this:** go to **[omkarharyan.paperkitelabs.com/ssc-boards-pyqs](https://omkarharyan.paperkitelabs.com/ssc-boards-pyqs)**. You can filter by medium, subject and year there, in English or Marathi.
 
@@ -38,6 +38,7 @@ File names look like `SSC March 2026 - Maths 1 Algebra - Marathi Medium.pdf`.
 
 - **Board papers:** published by MSBSHSE (Maharashtra State Board of Secondary and Higher Secondary Education).
 - **Scans:** collected from maharashtrastudy.com, AglaSem, CareerIndia and Careers360.
+- **Urdu medium papers (2022 to 2025):** scans from MH Board Question Papers, Urdu Medium ([mhboardqp.weebly.com](https://mhboardqp.weebly.com/)).
 - **Question banks:** from SCERT Maharashtra.
 
 These files are shared free for students. If you own a file here and want it removed, or you spot a wrong or missing paper, open an issue.
