@@ -7,3 +7,4 @@ wrangler.jsonc
 .gitignore
 .gitattributes
 .nojekyll
+worker.js

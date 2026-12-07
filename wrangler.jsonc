@@ -1,6 +1,9 @@
-// Cloudflare Workers static assets: serves the PDFs in this repo as they are (no build, no code).
+// Cloudflare Workers: serves the PDFs in this repo as static files, with worker.js in front of them
+// (forces a download for ?dl=1 and counts paper downloads).
 {
   "name": "ssc-board-papers",
+  "main": "worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "." }
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true },
+  "analytics_engine_datasets": [{ "binding": "DOWNLOADS", "dataset": "ssc_pdf_downloads" }]
 }
