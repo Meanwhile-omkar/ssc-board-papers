@@ -4,6 +4,8 @@
   "name": "ssc-board-papers",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true },
-  "analytics_engine_datasets": [{ "binding": "DOWNLOADS", "dataset": "ssc_pdf_downloads" }]
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true }
+  // Download counting: add this line back once Analytics Engine is enabled on the Cloudflare account
+  // (dash.cloudflare.com → Workers & Pages → Analytics Engine). worker.js skips counting without it.
+  // , "analytics_engine_datasets": [{ "binding": "DOWNLOADS", "dataset": "ssc_pdf_downloads" }]
 }
